@@ -144,6 +144,65 @@ Additional documentation, visualisations and reproducibility instructions may be
 - Additional testing on independent datasets would help assess generalisation.
 - Future work could explore real-time smartphone-based driving behaviour monitoring.
 
+
+## Results and Visualisations
+
+### Model Evaluation
+
+The project evaluates five classification approaches for identifying Slow, Normal and Aggressive driving behaviour:
+
+- Logistic Regression
+- K-Nearest Neighbours (KNN)
+- Support Vector Machine (SVM)
+- Random Forest
+- Hybrid CNN-LSTM
+
+### Confusion Matrices
+
+#### Random Forest
+![Random Forest Confusion Matrix](results/RANDOMFOREST.png)
+
+#### Support Vector Machine
+![SVM Confusion Matrix](results/SVM.png)
+
+#### Logistic Regression
+![Logistic Regression Confusion Matrix](results/LOGISTIC.png)
+
+#### K-Nearest Neighbours
+![KNN Confusion Matrix](results/KNN.png)
+
+#### CNN-LSTM
+![CNN-LSTM Confusion Matrix](results/CNNLSTM.png)
+
+### Explainable AI – SHAP
+
+SHAP was used to interpret the Random Forest model and examine the contribution of sensor-derived features to its predictions.
+
+![SHAP Feature Importance](results/SHAP.png)
+
+### Feature Correlation
+
+![Feature Correlation Heatmap](results/output.png)
+
+## Technologies Used
+
+- Python
+- Pandas and NumPy
+- Scikit-learn
+- TensorFlow / Keras
+- Imbalanced-learn (SMOTE)
+- SciPy
+- PyWavelets
+- SHAP
+- Matplotlib and Seaborn
+
+## Repository Structure
+
+- `train.ipynb` – Project implementation and model evaluation.
+- `requirements.txt` – Required Python libraries.
+- `results/` – Model evaluation and explainability visualisations.
+
+
 ## Author
 
 **Puppala Nithin**
